@@ -1,0 +1,508 @@
+{
+  "users": [
+    {
+      "id": "w-ramesh",
+      "role": "worker",
+      "name": "Ramesh Korrapati",
+      "phone": "9848012345",
+      "state": "AP",
+      "city": "Vijayawada",
+      "preferredLanguage": "te",
+      "trades": ["Centering Mason", "Bar Bending (5 yrs)", "Own Helmet & Boots"],
+      "expectedDailyWage": 1150,
+      "reliabilityScore": 4.9,
+      "attendanceRate": 98,
+      "completedJobsCount": 64,
+      "falseClaimsCount": 0,
+      "savedSchemes": ["sch-bocw", "sch-eshram"],
+      "verified": true
+    },
+    {
+      "id": "w-srinivas",
+      "role": "worker",
+      "name": "Srinivas Mudiraj",
+      "phone": "9848054321",
+      "state": "TS",
+      "city": "Hyderabad",
+      "preferredLanguage": "tenglish",
+      "trades": ["Brick & Block Mason", "Tile Laying (4 yrs)"],
+      "expectedDailyWage": 950,
+      "reliabilityScore": 4.7,
+      "attendanceRate": 95,
+      "completedJobsCount": 41,
+      "falseClaimsCount": 0,
+      "savedSchemes": ["sch-bocw"],
+      "verified": true
+    },
+    {
+      "id": "w-lakshmi",
+      "role": "worker",
+      "name": "Lakshmi Devi",
+      "phone": "9848099887",
+      "state": "AP",
+      "city": "Visakhapatnam",
+      "preferredLanguage": "te",
+      "trades": ["Site Helper & Loading", "Curing & Mixing (3 yrs)"],
+      "expectedDailyWage": 850,
+      "reliabilityScore": 4.8,
+      "attendanceRate": 97,
+      "completedJobsCount": 52,
+      "falseClaimsCount": 0,
+      "savedSchemes": ["sch-maternity"],
+      "verified": true
+    },
+    {
+      "id": "e-srisai",
+      "role": "employer",
+      "name": "Sri Sai Infra Projects",
+      "supervisorName": "Venkat Rao",
+      "phone": "9849011223",
+      "state": "AP",
+      "city": "Vijayawada & Hyderabad",
+      "preferredLanguage": "en",
+      "onTimePayScore": 99,
+      "workersHiredCount": 142,
+      "activeSitesCount": 4,
+      "resolvedDisputesCount": 6,
+      "totalDisputesCount": 6,
+      "falseClaimsCount": 0,
+      "verified": true
+    },
+    {
+      "id": "e-deccan",
+      "role": "employer",
+      "name": "Deccan Builders",
+      "supervisorName": "Contractor Mallesh G.",
+      "phone": "9849044556",
+      "state": "TS",
+      "city": "Hyderabad & Warangal",
+      "preferredLanguage": "tenglish",
+      "onTimePayScore": 86,
+      "workersHiredCount": 78,
+      "activeSitesCount": 2,
+      "resolvedDisputesCount": 3,
+      "totalDisputesCount": 5,
+      "falseClaimsCount": 0,
+      "verified": true
+    }
+  ],
+  "jobs": [
+    {
+      "id": "job-1",
+      "title": "Centering & Bar Bending",
+      "trade": "Centering",
+      "employerId": "e-srisai",
+      "employerName": "Sri Sai Infra Projects",
+      "supervisorName": "Venkat Rao",
+      "state": "AP",
+      "city": "Vijayawada",
+      "location": "Benz Circle, near NTR Metro Pillar 14, Vijayawada, AP",
+      "lat": 16.4971,
+      "lng": 80.6525,
+      "dailyPay": 1200,
+      "payoutSchedule": "Evening cash or UPI at 5:30 PM",
+      "workDetails": "Commercial slab centering & steel bar bending · 8 AM–5 PM · 6 days",
+      "qualifications": "2+ yrs rod bending / centering exp, safety helmet & boots",
+      "workersNeeded": 4,
+      "openings": 4,
+      "status": "OPEN",
+      "createdAt": "2026-12-29T07:30:00.000Z"
+    },
+    {
+      "id": "job-2",
+      "title": "Brick Masonry & Exterior Plastering",
+      "trade": "Masonry",
+      "employerId": "e-deccan",
+      "employerName": "Deccan Builders",
+      "supervisorName": "Contractor Mallesh G.",
+      "state": "TS",
+      "city": "Hyderabad",
+      "location": "Madhapur, opposite Cyber Towers Gate 2, Hyderabad, TS",
+      "lat": 17.4486,
+      "lng": 78.3908,
+      "dailyPay": 950,
+      "payoutSchedule": "Daily evening PhonePe/cash",
+      "workDetails": "Brick masonry wall & mortar mix · 9 AM–6 PM · 10 days",
+      "qualifications": "1 yr masonry helper exp, own trowel & plumb preferred",
+      "workersNeeded": 6,
+      "openings": 5,
+      "status": "OPEN",
+      "createdAt": "2026-12-29T07:45:00.000Z"
+    },
+    {
+      "id": "job-3",
+      "title": "RCC Centering Mistry",
+      "trade": "Centering",
+      "employerId": "e-srisai",
+      "employerName": "Sri Sai Infra Projects",
+      "supervisorName": "Venkat Rao",
+      "state": "TS",
+      "city": "Hyderabad",
+      "location": "Kukatpally Housing Board Phase 3, Pillar A-742, Hyderabad, TS",
+      "lat": 17.4849,
+      "lng": 78.3916,
+      "dailyPay": 1200,
+      "payoutSchedule": "Daily 6:00 PM cash/UPI · afternoon tea included",
+      "workDetails": "Slab centering, shuttering & prop alignment · 8 AM–5:30 PM · 15 days",
+      "qualifications": "Skilled Centering Mistry · 2+ yrs exp · helmet & boots provided",
+      "workersNeeded": 3,
+      "openings": 3,
+      "status": "OPEN",
+      "createdAt": "2026-12-29T08:00:00.000Z"
+    },
+    {
+      "id": "job-4",
+      "title": "Warehouse Loading & Cement Handling",
+      "trade": "Loading",
+      "employerId": "e-srisai",
+      "employerName": "Sri Sai Infra Projects",
+      "supervisorName": "Venkat Rao",
+      "state": "AP",
+      "city": "Visakhapatnam",
+      "location": "Gajuwaka Auto Nagar, Gate 4, Visakhapatnam, AP",
+      "lat": 17.6905,
+      "lng": 83.2089,
+      "dailyPay": 1050,
+      "payoutSchedule": "Evening payout 6 PM via UPI/cash",
+      "workDetails": "Cement bag loading & material stacking · 7 AM–4 PM · 4 days",
+      "qualifications": "Fit site helper · heavy lifting · safety gloves provided",
+      "workersNeeded": 5,
+      "openings": 4,
+      "status": "OPEN",
+      "createdAt": "2026-12-29T08:15:00.000Z"
+    },
+    {
+      "id": "job-5",
+      "title": "Electrical Conduit & Site Wiring",
+      "trade": "Electrical",
+      "employerId": "e-deccan",
+      "employerName": "Deccan Builders",
+      "supervisorName": "Contractor Mallesh G.",
+      "state": "TS",
+      "city": "Warangal",
+      "location": "Hanamkonda Chowrasta, Block B, Warangal, TS",
+      "lat": 18.0072,
+      "lng": 79.5584,
+      "dailyPay": 900,
+      "payoutSchedule": "Daily 6 PM cash/PhonePe",
+      "workDetails": "Concealed PVC conduit laying & box fixing · 8:30 AM–5:30 PM · 7 days",
+      "qualifications": "1+ yr electrical helper exp · insulated pliers preferred",
+      "workersNeeded": 2,
+      "openings": 2,
+      "status": "OPEN",
+      "createdAt": "2026-12-29T08:30:00.000Z"
+    },
+    {
+      "id": "job-6",
+      "title": "Tile Mason & Floor Finishing",
+      "trade": "Masonry",
+      "employerId": "e-srisai",
+      "employerName": "Sri Sai Infra Projects",
+      "supervisorName": "Venkat Rao",
+      "state": "AP",
+      "city": "Guntur",
+      "location": "Arundelpet 4th Line, Commercial Tower, Guntur, AP",
+      "lat": 16.3067,
+      "lng": 80.4365,
+      "dailyPay": 1100,
+      "payoutSchedule": "Evening 5:30 PM UPI / cash",
+      "workDetails": "Vitrified tile cutting, leveling & grouting · 8:30 AM–5:30 PM · 8 days",
+      "qualifications": "2 yrs floor tiling exp · clean spacer leveling",
+      "workersNeeded": 3,
+      "openings": 3,
+      "status": "OPEN",
+      "createdAt": "2026-12-29T08:45:00.000Z"
+    }
+  ],
+  "applications": [
+    {
+      "id": "app-1",
+      "jobId": "job-2",
+      "workerId": "w-ramesh",
+      "employerId": "e-deccan",
+      "status": "HIRED",
+      "checkInPin": "4821",
+      "checkedInShifts": ["2026-12-26", "2026-12-27", "2026-12-28"],
+      "createdAt": "2026-12-25T10:00:00.000Z"
+    },
+    {
+      "id": "app-2",
+      "jobId": "job-1",
+      "workerId": "w-ramesh",
+      "employerId": "e-srisai",
+      "status": "HIRED",
+      "checkInPin": "7390",
+      "checkedInShifts": ["2026-12-29"],
+      "createdAt": "2026-12-28T11:00:00.000Z"
+    },
+    {
+      "id": "app-3",
+      "jobId": "job-3",
+      "workerId": "w-srinivas",
+      "employerId": "e-srisai",
+      "status": "HIRED",
+      "checkInPin": "5164",
+      "checkedInShifts": [],
+      "createdAt": "2026-12-28T14:00:00.000Z"
+    },
+    {
+      "id": "app-4",
+      "jobId": "job-4",
+      "workerId": "w-lakshmi",
+      "employerId": "e-srisai",
+      "status": "APPLIED",
+      "checkInPin": null,
+      "checkedInShifts": [],
+      "createdAt": "2026-12-29T09:10:00.000Z"
+    }
+  ],
+  "complaints": [
+    {
+      "id": "KM-4082",
+      "direction": "WORKER_TO_EMPLOYER",
+      "category": "Unsafe Worksite",
+      "urgent": true,
+      "status": "Open",
+      "triageOutcome": null,
+      "filedByUserId": "w-srinivas",
+      "filedByRole": "worker",
+      "filedByName": "Srinivas Mudiraj",
+      "againstUserId": "e-deccan",
+      "againstRole": "employer",
+      "againstName": "Deccan Builders",
+      "linkedApplicationId": null,
+      "channel": "Voice AI",
+      "amountOwed": 0,
+      "description": "Missing scaffolding & safety harness on 3rd floor exterior slab work.",
+      "location": "Gachibowli Plot 14, Hyderabad, TS",
+      "proofType": "Site Safety Voice Statement",
+      "proofRef": "VOICE-SAFE-4082",
+      "checkedInShiftsCount": 0,
+      "legitimacy": {
+        "badge": "WALKIN_SAFETY_ALERT",
+        "label": "Walk-in Safety Alert (Pending Coordinator Verification)",
+        "reasons": [
+          "Safety hazard / 108 emergency bypasses contract lock",
+          "Voice safety log attached",
+          "Zero instant Trust Score penalty before staff review"
+        ],
+        "scoreImpactHeld": true
+      },
+      "coordinatorNote": "Helpdesk coordinator calling site supervisor to verify safety rail installation.",
+      "counterReply": null,
+      "createdAt": "2026-12-29T09:15:00.000Z",
+      "updatedAt": "2026-12-29T09:15:00.000Z"
+    },
+    {
+      "id": "KM-4079",
+      "direction": "WORKER_TO_EMPLOYER",
+      "category": "Unpaid Wages",
+      "urgent": false,
+      "status": "Under Review",
+      "triageOutcome": null,
+      "filedByUserId": "w-ramesh",
+      "filedByRole": "worker",
+      "filedByName": "Ramesh Korrapati",
+      "againstUserId": "e-deccan",
+      "againstRole": "employer",
+      "againstName": "Deccan Builders",
+      "linkedApplicationId": "app-1",
+      "channel": "Voice AI",
+      "amountOwed": 1350,
+      "description": "Worked 3 full days (₹950/day = ₹2,850) on brick masonry wall. Site supervisor paid ₹1,500 cash and withheld ₹1,350 balance.",
+      "location": "Madhapur, opposite Cyber Towers Gate 2, Hyderabad, TS",
+      "proofType": "3 Verified Daily Shift Check-Ins + Voice Statement",
+      "proofRef": "SHIFT-LOG-app-1",
+      "checkedInShiftsCount": 3,
+      "legitimacy": {
+        "badge": "HIGH_CONFIDENCE",
+        "label": "High Confidence (Hired Link + 3 Shift Check-Ins)",
+        "reasons": [
+          "Verified Hired job contract (app-1)",
+          "3 daily site check-in timestamps recorded on shift",
+          "Zero instant Trust Score penalty before counter-proof"
+        ],
+        "scoreImpactHeld": true
+      },
+      "coordinatorNote": "Attendance log verified (3 check-ins). Contractor asked to submit UPI UTR or settle ₹1,350 by 6 PM.",
+      "counterReply": null,
+      "createdAt": "2026-12-28T17:30:00.000Z",
+      "updatedAt": "2026-12-29T08:00:00.000Z"
+    },
+    {
+      "id": "KM-4074",
+      "direction": "EMPLOYER_TO_WORKER",
+      "category": "Confirmed No-Show",
+      "urgent": false,
+      "status": "Open",
+      "triageOutcome": null,
+      "filedByUserId": "e-srisai",
+      "filedByRole": "employer",
+      "filedByName": "Sri Sai Infra Projects",
+      "againstUserId": "w-srinivas",
+      "againstRole": "worker",
+      "againstName": "Srinivas Mudiraj",
+      "linkedApplicationId": "app-3",
+      "channel": "Web Form",
+      "amountOwed": 0,
+      "description": "Confirmed 8:00 AM RCC Centering shift for Kukatpally Phase 3, but failed to report on site (0 PIN check-ins recorded).",
+      "location": "Kukatpally Housing Board Phase 3, Hyderabad, TS",
+      "proofType": "Unclaimed 4-Digit Shift Check-In PIN (5164)",
+      "proofRef": "PIN-ABSENT-5164",
+      "checkedInShiftsCount": 0,
+      "legitimacy": {
+        "badge": "HIGH_CONFIDENCE",
+        "label": "High Confidence (Hired Link + 0 Check-In Proof)",
+        "reasons": [
+          "Verified Hired job contract (app-3)",
+          "Zero shift check-in records support no-show claim",
+          "Worker retains Right-to-Reply before any reliability change"
+        ],
+        "scoreImpactHeld": true
+      },
+      "coordinatorNote": "Awaiting worker response or medical/transport explanation.",
+      "counterReply": null,
+      "createdAt": "2026-12-28T15:20:00.000Z",
+      "updatedAt": "2026-12-28T15:20:00.000Z"
+    }
+  ],
+  "schemes": [
+    {
+      "id": "sch-bocw",
+      "stateScope": "BOTH",
+      "stateLabel": "AP & TS",
+      "category": "WELFARE BOARD",
+      "benefitBadge": "Up to ₹2L Cover",
+      "title": {
+        "en": "AP & TS BOCW Worker Registration Card",
+        "te": "AP & TS భవన నిర్మాణ కార్మిక కార్డు (BOCW)",
+        "tenglish": "AP & TS BOCW Construction Worker Card"
+      },
+      "subtitle": {
+        "en": "Building & Other Construction Workers Welfare Board",
+        "te": "భవన మరియు ఇతర నిర్మాణ కార్మికుల సంక్షేమ బోర్డు",
+        "tenglish": "Building & construction workers welfare card"
+      },
+      "whoQualifies": {
+        "en": "Age 18–60 with 90+ days construction work in AP or Telangana in past 12 months.",
+        "te": "18–60 ఏళ్ల వయస్సు కలిగి, గత ఏడాదిలో AP లేదా తెలంగాణలో కనీసం 90 రోజులు పనిచేసిన వారు.",
+        "tenglish": "Age 18–60, AP/TS lo last 1 year lo 90 days pani chesina vallu."
+      },
+      "applySteps": {
+        "en": "1. Gather 90-day contractor work certificate -> 2. Visit nearest MeeSeva / Grama Sachivalayam -> 3. Complete biometric & get BOCW ID card.",
+        "te": "1. 90 రోజుల పని సర్టిఫికెట్ తీసుకోండి -> 2. దగ్గరలోని మీసేవ / గ్రామ సచివాలయానికి వెళ్లండి -> 3. కార్డు పొందండి.",
+        "tenglish": "1. Contractor 90-day proof teesukondi -> 2. MeeSeva / Sachivalayam lo apply cheyandi -> 3. BOCW card vastundi."
+      },
+      "docs": ["Aadhaar Card", "Bank Passbook", "90-Day Work Proof", "2 Photos"],
+      "voiceScriptTe": "ఏపీ మరియు తెలంగాణ భవన నిర్మాణ కార్మిక కార్డు కోసం మీకు ఆధార్ కార్డు, బ్యాంక్ పాస్‌బుక్, 90 రోజుల పని సర్టిఫికెట్ మరియు 2 ఫోటోలు కావాలి. దగ్గరలోని మీసేవ లేదా గ్రామ సచివాలయంలో దరఖాస్తు చేసుకోవచ్చు.",
+      "voiceScript": {
+        "te": "ఏపీ మరియు తెలంగాణ భవన నిర్మాణ కార్మిక కార్డు కోసం మీకు ఆధార్ కార్డు, బ్యాంక్ పాస్‌బుక్, 90 రోజుల పని సర్టిఫికెట్ మరియు 2 ఫోటోలు కావాలి. దగ్గరలోని మీసేవ లేదా గ్రామ సచివాలయంలో దరఖాస్తు చేసుకోవచ్చు.",
+        "en": "For the AP and Telangana BOCW Construction Worker Card, you need Aadhaar, Bank Passbook, a 90-day work certificate, and 2 photos. Apply at your nearest MeeSeva or Grama Sachivalayam for benefits up to 2 lakh rupees.",
+        "tenglish": "ఏపీ మరియు తెలంగాణ భవన నిర్మాణ కార్మిక కార్డు కోసం ఆధార్, బ్యాంక్ పాస్‌బుక్, 90 రోజుల పని ప్రూఫ్, రెండు ఫోటోలు కావాలి. దగ్గరలో ఉన్న మీసేవలో అప్లై చేయండి."
+      }
+    },
+    {
+      "id": "sch-accident",
+      "stateScope": "BOTH",
+      "stateLabel": "AP & TS",
+      "category": "ACCIDENT & MEDICAL",
+      "benefitBadge": "₹5L Accident",
+      "title": {
+        "en": "Accident & Hospitalization Relief",
+        "te": "ప్రమాద & ఆసుపత్రి చికిత్స సహాయం",
+        "tenglish": "Worksite Accident & Hospital Relief"
+      },
+      "subtitle": {
+        "en": "AP & Telangana Worksite Injury & Trauma Cover",
+        "te": "పని ప్రదేశంలో గాయాలు & అత్యవసర వైద్య సహాయం",
+        "tenglish": "Worksite injury & hospitalization financial cover"
+      },
+      "whoQualifies": {
+        "en": "Active BOCW or e-Shram registered workers injured on site or commuting to worksite.",
+        "te": "BOCW లేదా e-Shram కార్డు ఉండి పని స్థలంలో లేదా ప్రయాణంలో గాయపడిన కార్మికులు.",
+        "tenglish": "BOCW leda e-Shram card unna workers site lo gaayapadite."
+      },
+      "applySteps": {
+        "en": "1. Call 108 immediately for ambulance -> 2. Keep hospital discharge summary & bills -> 3. Submit claim within 30 days at Labour Circle.",
+        "te": "1. అత్యవసరమైతే వెంటనే 108 కు కాల్ చేయండి -> 2. ఆసుపత్రి బిల్లులు దాచండి -> 3. 30 రోజుల్లో లేబర్ ఆఫీస్‌లో దరఖాస్తు చేయండి.",
+        "tenglish": "1. Urgent aite ventane 108 ki call cheyandi -> 2. Hospital bills dachandi -> 3. 30 days lo Labour office lo ivvandi."
+      },
+      "docs": ["BOCW / e-Shram ID", "Hospital Bills & Discharge", "Bank Passbook", "FIR / Site Report"],
+      "voiceScriptTe": "పని స్థలంలో ప్రమాదం జరిగితే ముందుగా 108 అంబులెన్స్‌కు కాల్ చేయండి. తర్వాత ఆసుపత్రి బిల్లులు, BOCW కార్డు మరియు బ్యాంక్ పాస్‌బుక్‌తో 30 రోజుల్లో లేబర్ కార్యాలయంలో సహాయం కోసం దరఖాస్తు చేయండి.",
+      "voiceScript": {
+        "te": "పని స్థలంలో ప్రమాదం జరిగితే ముందుగా 108 అంబులెన్స్‌కు కాల్ చేయండి. తర్వాత ఆసుపత్రి బిల్లులు, బీవోసీడబ్ల్యూ కార్డు మరియు బ్యాంక్ పాస్‌బుక్‌తో 30 రోజుల్లో లేబర్ కార్యాలయంలో సహాయం కోసం దరఖాస్తు చేయండి.",
+        "en": "If an accident happens on site, call 108 immediately. Keep your hospital bills and discharge summary and submit a claim within 30 days with your BOCW card and bank passbook for up to 5 lakh rupees cover.",
+        "tenglish": "సైట్‌లో యాక్సిడెంట్ అయితే ముందుగా 108 కు కాల్ చేయండి. హాస్పిటల్ బిల్స్, కార్డు, పాస్‌బుక్‌తో 30 రోజుల్లో లేబర్ ఆఫీసులో సబ్మిట్ చేయండి."
+      }
+    },
+    {
+      "id": "sch-maternity",
+      "stateScope": "AP",
+      "stateLabel": "AP & TS",
+      "category": "MATERNITY & EDUCATION",
+      "benefitBadge": "₹30,000 Grant",
+      "title": {
+        "en": "Maternity & Children's Education Grant",
+        "te": "ప్రసూతి & పిల్లల చదువు ఆర్థిక సహాయం",
+        "tenglish": "Maternity & Children School Scholarship"
+      },
+      "subtitle": {
+        "en": "Family Welfare & Schooling Support for Construction Workers",
+        "te": "మహిళా కార్మికులకు ప్రసూతి సహాయం & పిల్లల స్కాలర్‌షిప్",
+        "tenglish": "Women workers maternity help & children school grant"
+      },
+      "whoQualifies": {
+        "en": "Registered BOCW women workers (up to 2 births) and school/college-going children of workers.",
+        "te": "BOCW నమోదిత మహిళా కార్మికులు (2 కాన్పుల వరకు) మరియు స్కూల్/కాలేజీ పిల్లలు.",
+        "tenglish": "Registered BOCW women workers mariyu school/college pilla-lu."
+      },
+      "applySteps": {
+        "en": "1. Attach birth certificate or school bonafide -> 2. Verify active BOCW card -> 3. Submit online via MeeSeva for direct bank transfer.",
+        "te": "1. పుట్టిన సర్టిఫికెట్ లేదా స్కూల్ బోనఫైడ్ జత చేయండి -> 2. మీసేవ ద్వారా అప్లై చేయండి -> 3. డబ్బు నేరుగా బ్యాంకులో పడుతుంది.",
+        "tenglish": "1. Birth leda school bonafide attach cheyandi -> 2. MeeSeva lo apply cheyandi -> 3. Direct bank transfer."
+      },
+      "docs": ["Active BOCW Card", "Birth / Bonafide Certificate", "Bank Passbook", "Aadhaar"],
+      "voiceScriptTe": "మహిళా నిర్మాణ కార్మికులకు ప్రసూతి సహాయం మరియు పిల్లల చదువు కోసం ఆర్థిక సహాయం లభిస్తుంది. మీ యాక్టివ్ BOCW కార్డు, స్కూల్ బోనఫైడ్ లేదా పుట్టిన సర్టిఫికెట్‌తో మీసేవలో దరఖాస్తు చేయండి.",
+      "voiceScript": {
+        "te": "మహిళా నిర్మాణ కార్మికులకు ప్రసూతి సహాయం మరియు పిల్లల చదువు కోసం ఆర్థిక సహాయం లభిస్తుంది. మీ యాక్టివ్ బీవోసీడబ్ల్యూ కార్డు, స్కూల్ బోనఫైడ్ లేదా పుట్టిన సర్టిఫికెట్‌తో మీసేవలో దరఖాస్తు చేయండి.",
+        "en": "Registered BOCW women workers receive maternity support and schooling grants up to 30,000 rupees per year. Attach your birth or school bonafide certificate with your active BOCW card at MeeSeva.",
+        "tenglish": "మహిళా వర్కర్లకు మెటర్నిటీ సహాయం మరియు పిల్లల స్కూల్ స్కాలర్‌షిప్ మీసేవలో యాక్టివ్ కార్డు, బోనఫైడ్ సర్టిఫికెట్‌తో వస్తుంది."
+      }
+    },
+    {
+      "id": "sch-eshram",
+      "stateScope": "BOTH",
+      "stateLabel": "AP & TS",
+      "category": "E-SHRAM & PENSION",
+      "benefitBadge": "₹3,000 / mo",
+      "title": {
+        "en": "e-Shram Card & Monthly Pension (PM-SYM)",
+        "te": "ఈ-శ్రమ్ కార్డు & నెలవారీ పెన్షన్",
+        "tenglish": "e-Shram UAN Card & Old-Age Pension"
+      },
+      "subtitle": {
+        "en": "Unorganized Daily-Wage Worker ID & Old-Age Security after 60",
+        "te": "అసంఘటిత కార్మికుల గుర్తింపు & 60 ఏళ్ల తర్వాత పెన్షన్",
+        "tenglish": "Daily-wage UAN card & 60 yrs tarvata monthly pension"
+      },
+      "whoQualifies": {
+        "en": "Unorganized daily-wage workers aged 18–40 with mobile-linked Aadhaar and bank account.",
+        "te": "18–40 ఏళ్ల మధ్య ఉండి, బ్యాంక్ ఖాతా మరియు ఆధార్ ఉన్న అసంఘటిత కార్మికులు.",
+        "tenglish": "18–40 age unna daily-wage workers with Aadhaar & bank account."
+      },
+      "applySteps": {
+        "en": "1. Verify Aadhaar mobile OTP -> 2. Link IFSC bank account at CSC / MeeSeva -> 3. Download UAN card immediately.",
+        "te": "1. ఆధార్ ఫోన్ ఓటీపీ వెరిఫై చేయండి -> 2. బ్యాంక్ అకౌంట్ లింక్ చేయండి -> 3. వెంటనే e-Shram UAN కార్డు డౌన్‌లోడ్ చేసుకోండి.",
+        "tenglish": "1. Aadhaar OTP verify cheyandi -> 2. Bank IFSC link cheyandi -> 3. UAN card ventane download avutundi."
+      },
+      "docs": ["Aadhaar Card", "Mobile Linked OTP", "Bank IFSC & Passbook"],
+      "voiceScriptTe": "ఈ-శ్రమ్ కార్డు మరియు పెన్షన్ కోసం ఆధార్ కార్డు, మొబైల్ నంబర్ మరియు బ్యాంక్ ఖాతా వివరాలు సరిపోతాయి. దగ్గరలోని CSC లేదా మీసేవలో 5 నిమిషాల్లో UAN కార్డు పొందవచ్చు.",
+      "voiceScript": {
+        "te": "ఈ-శ్రమ్ కార్డు మరియు నెలకు మూడు వేల రూపాయల పెన్షన్ కోసం ఆధార్ కార్డు, మొబైల్ నంబర్ మరియు బ్యాంక్ ఖాతా వివరాలు సరిపోతాయి. దగ్గరలోని మీసేవలో ఐదు నిమిషాల్లో కార్డు పొందవచ్చు.",
+        "en": "For the e-Shram card and 3,000 rupees monthly pension after age 60, bring your Aadhaar card, linked mobile phone, and bank passbook to any MeeSeva or CSC center.",
+        "tenglish": "ఈ-శ్రమ్ కార్డు మరియు 60 ఏళ్ల తర్వాత నెలకు మూడు వేల పెన్షన్ కోసం ఆధార్, ఫోన్, బ్యాంక్ పాస్‌బుక్ తీసుకొని మీసేవకు వెళ్లండి."
+      }
+    }
+  ],
+  "ivrLogs": []
+}
